@@ -15,7 +15,7 @@
 naman@lodha
 -----------
 OS: ... macOS, Linux, Windows, iOS, Android
-Uptime: ................. 20 years, 28 days
+Uptime: ................. 20 years, 29 days
 Host: ......................... Naman Lodha
 Kernel: .. CAM (Computer Aided Manufacturing) Operator
 IDE: ... IntelliJ IDEA, VSCode, Antigravity
@@ -35,8 +35,8 @@ Repos: ................................. 37
 Contributed: ........................... 28
 Followers: .............................. 9
 Stars: .................................. 6
-Commits: .............................. 361
-Lines of Code: .................. 1,372,018
+Commits: .............................. 362
+Lines of Code: .................. 1,372,052
 <!--END_SECTION:terminal-->
 ```
 
