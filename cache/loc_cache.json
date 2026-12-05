@@ -70,7 +70,7 @@
     "deletions": 6032
   },
   "naman616/naman616": {
-    "last_sha": "b53317f91a6f4427e443e1a3caf0c175134d3894",
+    "last_sha": "7770af6d4b9814de994b17cd8251310765b3bfb8",
     "additions": 995,
     "deletions": 13
   },
@@ -142,6 +142,11 @@
   "naman616/leetsync": {
     "last_sha": "f7325d411c614f253173fd6f0a3da606df68c5a2",
     "additions": 160,
+    "deletions": 0
+  },
+  "naman616/mics-valuation-portal-prototype": {
+    "last_sha": "0625a21ace5fa0018ab92934bf9a8c8607716d2b",
+    "additions": 1814,
     "deletions": 0
   }
 }
